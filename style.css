@@ -1,0 +1,41 @@
+/* My Daily Tasks - Styling */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input, select {
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #2563eb;
+}
+
+section {
+    margin-bottom: 20px;
+}
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .flex {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 24px;
+    }
+}
